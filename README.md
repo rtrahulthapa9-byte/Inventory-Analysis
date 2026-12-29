@@ -5,6 +5,10 @@
 # PROJECT OVERVIEW
 This project analyzes inventory data in Microsoft Excel using one dataset with two sheets, Products and Stock Transactions, linked by Product_ID
 
+![Image](https://github.com/rtrahulthapa9-byte/Inventory-Management-Analysis/blob/41bb7b5dc4602bad09607bd1abbd65752c3cd081/File/Image.jpg)
+
+- [Download Dataset (Excel)](Inventory_Dataset.xlsx?raw=true)
+
 # OBJECTIVE
 1: Track the current stock position of each product.
 
@@ -75,7 +79,6 @@ This project analyzes inventory data in Microsoft Excel using one dataset with t
 This project shows how Excel can turn product and stock transaction data into clear MIS reports. The custom columns and functions make it easier to track stock position, review monthly sales trends and measure supplier delivery performance, supporting better inventory and purchasing decisions.
 
 
-![Image](https://github.com/rtrahulthapa9-byte/Inventory-Management-MIS-Report/blob/1050f089ae042b4573fc470bcd7d50c0561543c4/Dasboard.jpg)
 
 
 
