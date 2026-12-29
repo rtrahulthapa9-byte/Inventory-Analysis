@@ -7,7 +7,7 @@ This project analyzes inventory data in Microsoft Excel using one dataset with t
 
 ![Image](https://github.com/rtrahulthapa9-byte/Inventory-Management-Analysis/blob/41bb7b5dc4602bad09607bd1abbd65752c3cd081/File/Image.jpg)
 
-- [Download Dataset (Excel)](Inventory_Dataset.xlsx?raw=true)
+- [Download Dataset (Excel)](https://github.com/rtrahulthapa9-byte/Inventory-Management-Analysis/blob/1cf5dabd676be4299e68663c0ad2bd4ecaef9e42/File/Inventory_Data.xlsx)
 
 # OBJECTIVE
 1: Track the current stock position of each product.
