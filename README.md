@@ -7,6 +7,10 @@ This project analyzes inventory data in Microsoft Excel using one dataset with t
 
 ![Image](https://github.com/rtrahulthapa9-byte/Inventory-Management-Analysis/blob/41bb7b5dc4602bad09607bd1abbd65752c3cd081/File/Image.jpg)
 
+- [View Full Report](https://github.com/rtrahulthapa9-byte/Inventory-Management-Analysis/blob/175a3402ee943352ed8f505853933b79ee9f5448/File/View%20Full%20Report.pdf)
+
+
+
 - [Download Dataset (Excel)](https://github.com/rtrahulthapa9-byte/Inventory-Management-Analysis/blob/1cf5dabd676be4299e68663c0ad2bd4ecaef9e42/File/Inventory_Data.xlsx)
 
 # OBJECTIVE
