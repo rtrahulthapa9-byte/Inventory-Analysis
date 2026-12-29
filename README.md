@@ -55,7 +55,7 @@ This project analyzes inventory data in Microsoft Excel using one dataset with t
 # KEY INSIGHTS
 **Stock Position**
 
-1: 16 of 60 products (26.7%) are below their reorder level. The category with the most such products is Groceries & Staples (4 products). These should be reordered first, starting with products that have a long lead time.					
+1: 16 of 60 products (27%) are below their reorder level. The category with the most such products is Groceries & Staples (4 products). These should be reordered first, starting with products that have a long lead time.					
 
 2: 9 of the 16 products are completely out of stock (closing stock 0), including Whole Wheat Atta, Sugar, Iodized Salt and Full Cream Milk. These are lost sales every day, so they come first.	
 
